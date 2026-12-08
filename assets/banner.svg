@@ -1,59 +1,191 @@
-<svg width="100%" height="220" viewBox="0 0 1000 220" fill="none" xmlns="http://www.w3.org/2000/svg">
+<svg width="100%" viewBox="0 0 1200 280" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    <!-- Background Gradient -->
+    <!-- Deep Background Gradient -->
     <linearGradient id="bg-grad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#090D16" />
-      <stop offset="50%" stop-color="#0D1117" />
-      <stop offset="100%" stop-color="#161B22" />
+      <stop offset="0%" stop-color="#06090F" />
+      <stop offset="55%" stop-color="#0D1117" />
+      <stop offset="100%" stop-color="#111827" />
     </linearGradient>
 
-    <!-- Accent Line Gradient -->
+    <!-- Top & Ring Accent Gradient -->
     <linearGradient id="accent-grad" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#58A6FF" />
-      <stop offset="50%" stop-color="#8957E5" />
-      <stop offset="100%" stop-color="#238636" />
+      <stop offset="45%" stop-color="#A371F7" />
+      <stop offset="100%" stop-color="#3FB950" />
     </linearGradient>
 
-    <!-- Subtle Glow -->
-    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
-      <feGaussianBlur stdDeviation="8" result="blur" />
-      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    <!-- Subtle Panel Background -->
+    <linearGradient id="panel-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#121923" stop-opacity="0.9" />
+      <stop offset="100%" stop-color="#0B1018" stop-opacity="0.94" />
+    </linearGradient>
+
+    <!-- Center Hub Glow -->
+    <radialGradient id="hub-glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#58A6FF" stop-opacity="0.34" />
+      <stop offset="55%" stop-color="#8957E5" stop-opacity="0.14" />
+      <stop offset="100%" stop-color="#0D1117" stop-opacity="0" />
+    </radialGradient>
+
+    <!-- Subtle Glow Filter -->
+    <filter id="soft-glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="4.5" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
     </filter>
 
-    <!-- Tech Grid Pattern -->
-    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
-      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#21262D" stroke-width="0.7" stroke-opacity="0.6"/>
+    <!-- Blueprint Micro Grid -->
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#1E2733" stroke-width="0.7" stroke-opacity="0.65" />
     </pattern>
+
+    <!-- Trace Paths Connecting Nodes to Hub Edge -->
+    <path id="path-argus" d="M 792 86 L 842 86 L 874 116" />
+    <path id="path-omni" d="M 1018 86 L 968 86 L 936 116" />
+    <path id="path-tools" d="M 792 204 L 842 204 L 874 174" />
+    <path id="path-backup" d="M 1018 204 L 968 204 L 936 174" />
   </defs>
 
-  <!-- Background Base -->
-  <rect width="1000" height="220" rx="16" fill="url(#bg-grad)" />
-  <rect width="1000" height="220" rx="16" fill="url(#grid)" />
+  <!-- Card Frame & Grid -->
+  <rect width="1200" height="280" rx="16" fill="url(#bg-grad)" />
+  <rect width="1200" height="280" rx="16" fill="url(#grid)" />
 
-  <!-- Ambient Glow Blobs -->
-  <circle cx="150" cy="40" r="90" fill="#58A6FF" fill-opacity="0.08" filter="url(#glow)"/>
-  <circle cx="850" cy="180" r="110" fill="#8957E5" fill-opacity="0.08" filter="url(#glow)"/>
+  <!-- Subtle Corner Tech Brackets -->
+  <path d="M 18 32 L 18 18 L 32 18" stroke="#30363D" stroke-width="1.5" />
+  <path d="M 1168 18 L 1182 18 L 1182 32" stroke="#30363D" stroke-width="1.5" />
+  <path d="M 18 248 L 18 262 L 32 262" stroke="#30363D" stroke-width="1.5" />
+  <path d="M 1168 262 L 1182 262 L 1182 248" stroke="#30363D" stroke-width="1.5" />
 
-  <!-- Top Accent Terminal Bar -->
-  <rect x="0" y="0" width="1000" height="4" fill="url(#accent-grad)" rx="2"/>
+  <!-- Outer Hairline Border + Top Accent Bar -->
+  <rect x="0.5" y="0.5" width="1199" height="279" rx="16" stroke="#30363D" stroke-width="1" />
+  <rect x="16" y="0" width="1168" height="3" rx="1.5" fill="url(#accent-grad)" />
 
-  <!-- Status Indicator Dot & Subhead -->
-  <circle cx="50" cy="48" r="4" fill="#238636" />
-  <text x="64" y="52" fill="#7EE787" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" letter-spacing="1.5">PRODUCTION SYSTEMS • READY TO SCALE</text>
+  <!-- Ambient Glow Behind Right Topology -->
+  <circle cx="905" cy="145" r="145" fill="url(#hub-glow)" />
 
-  <!-- Main Name Title -->
-  <text x="50" y="115" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="52" font-weight="800" letter-spacing="-0.5">UJJWAL KUMAR</text>
+  <!-- ==================== LEFT SECTION: IDENTITY & TERMINAL ==================== -->
 
-  <!-- Professional Subtitle -->
-  <text x="52" y="152" fill="#58A6FF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="18" font-weight="600" letter-spacing="1.2">AI SYSTEMS &amp; PLATFORM ENGINEER</text>
-  <text x="445" y="152" fill="#8B949E" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="18" font-weight="400">|</text>
-  <text x="460" y="152" fill="#C9D1D9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="500" letter-spacing="0.5">Distributed Infrastructure &amp; Cloud</text>
+  <!-- Live Status Pill -->
+  <rect x="52" y="34" width="296" height="26" rx="13" fill="#0F1D17" stroke="#238636" stroke-width="1" stroke-opacity="0.7" />
+  <circle cx="70" cy="47" r="6" fill="#3FB950" fill-opacity="0.28">
+    <animate attributeName="r" values="4;8;4" dur="2.2s" repeatCount="indefinite" />
+    <animate attributeName="fill-opacity" values="0.45;0.05;0.45" dur="2.2s" repeatCount="indefinite" />
+  </circle>
+  <circle cx="70" cy="47" r="3.5" fill="#3FB950" />
+  <text x="84" y="51" fill="#7EE787" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="700" letter-spacing="1.05">SYSTEM ONLINE · JAIPUR // REMOTE</text>
 
-  <!-- Bottom Tech Tags -->
-  <g transform="translate(52, 178)">
-    <text x="0" y="16" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12">KAFKA • KUBERNETES • EDGE AI • LINUX KERNEL • GITOPS • ANSIBLE • TERRAFORM</text>
+  <!-- Main Name -->
+  <text x="50" y="114" fill="#F0F6FC" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="52" font-weight="800" letter-spacing="-0.8">UJJWAL KUMAR</text>
+
+  <!-- Role Subtitle (single text with tspans + explicit dx so spacing is exact everywhere) -->
+  <text x="52" y="148" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" letter-spacing="0.8">
+    <tspan fill="#58A6FF">PLATFORM &amp; AI SYSTEMS ENGINEER</tspan><tspan dx="10" fill="#484F58" font-weight="400" letter-spacing="0">|</tspan><tspan dx="10" fill="#9CA3AF" font-size="15" font-weight="500" letter-spacing="0.2">Distributed Infra · Edge AI · Linux</tspan>
+  </text>
+
+  <!-- Terminal Command Strip (aligned flush with badge row width=530) -->
+  <rect x="52" y="170" width="530" height="36" rx="8" fill="#090D14" stroke="#21262D" stroke-width="1" />
+  <text x="68" y="192" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="12.5">
+    <tspan fill="#3FB950" font-weight="700">$</tspan><tspan dx="8" fill="#E6EDF3">deploy --mesh wireguard --stack rust,python,go,k3s,kafka</tspan><tspan dx="5" fill="#58A6FF">█<animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.49;0.5;1" dur="1.1s" repeatCount="indefinite" /></tspan>
+  </text>
+
+  <!-- Tech Stack Badges -->
+  <g transform="translate(52, 222)" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="700">
+    <rect x="0" y="0" width="64" height="24" rx="6" fill="#1A1410" stroke="#F0883E" stroke-opacity="0.55" />
+    <text x="32" y="16" text-anchor="middle" fill="#FFA657">RUST</text>
+
+    <rect x="74" y="0" width="76" height="24" rx="6" fill="#101A28" stroke="#58A6FF" stroke-opacity="0.55" />
+    <text x="112" y="16" text-anchor="middle" fill="#79C0FF">PYTHON</text>
+
+    <rect x="160" y="0" width="52" height="24" rx="6" fill="#0E1D24" stroke="#39C5CF" stroke-opacity="0.55" />
+    <text x="186" y="16" text-anchor="middle" fill="#56D4DD">GO</text>
+
+    <rect x="222" y="0" width="110" height="24" rx="6" fill="#171426" stroke="#A371F7" stroke-opacity="0.55" />
+    <text x="277" y="16" text-anchor="middle" fill="#D2A8FF">KUBERNETES</text>
+
+    <rect x="342" y="0" width="74" height="24" rx="6" fill="#161B22" stroke="#8B949E" stroke-opacity="0.5" />
+    <text x="379" y="16" text-anchor="middle" fill="#C9D1D9">KAFKA</text>
+
+    <rect x="426" y="0" width="104" height="24" rx="6" fill="#0F1E16" stroke="#3FB950" stroke-opacity="0.55" />
+    <text x="478" y="16" text-anchor="middle" fill="#7EE787">ARCH LINUX</text>
   </g>
 
-  <!-- Bottom Subtle Border -->
-  <rect x="0" y="217" width="1000" height="3" fill="#30363D" opacity="0.8"/>
+  <!-- ==================== RIGHT SECTION: ANIMATED TOPOLOGY ==================== -->
+
+  <!-- Topology Container Card -->
+  <rect x="646" y="28" width="518" height="224" rx="14" fill="url(#panel-grad)" stroke="#26303D" stroke-width="1" />
+  <text x="666" y="49" fill="#6E7681" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="600" letter-spacing="1.2">CONTROL PLANE // EVENT MESH</text>
+  <text x="1144" y="49" text-anchor="end" fill="#3FB950" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="700">● 4 NODES ACTIVE</text>
+
+  <!-- Static Connection Circuit Paths -->
+  <use href="#path-argus" stroke="#58A6FF" stroke-opacity="0.34" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+  <use href="#path-omni" stroke="#A371F7" stroke-opacity="0.34" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+  <use href="#path-tools" stroke="#F0883E" stroke-opacity="0.34" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+  <use href="#path-backup" stroke="#3FB950" stroke-opacity="0.34" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+
+  <!-- Animated Flowing Telemetry Packets (inline path for universal <img> SVG support) -->
+  <circle r="3.4" fill="#79C0FF" filter="url(#soft-glow)">
+    <animateMotion dur="2.4s" repeatCount="indefinite" path="M 792 86 L 842 86 L 874 116" keyPoints="0;1;0" keyTimes="0;0.5;1" calcMode="linear" />
+  </circle>
+  <circle r="3.4" fill="#D2A8FF" filter="url(#soft-glow)">
+    <animateMotion dur="2.9s" repeatCount="indefinite" begin="0.6s" path="M 1018 86 L 968 86 L 936 116" keyPoints="0;1;0" keyTimes="0;0.5;1" calcMode="linear" />
+  </circle>
+  <circle r="3.4" fill="#FFA657" filter="url(#soft-glow)">
+    <animateMotion dur="2.7s" repeatCount="indefinite" begin="1.1s" path="M 792 204 L 842 204 L 874 174" keyPoints="0;1;0" keyTimes="0;0.5;1" calcMode="linear" />
+  </circle>
+  <circle r="3.4" fill="#7EE787" filter="url(#soft-glow)">
+    <animateMotion dur="3.2s" repeatCount="indefinite" begin="0.3s" path="M 1018 204 L 968 204 L 936 174" keyPoints="0;1;0" keyTimes="0;0.5;1" calcMode="linear" />
+  </circle>
+
+  <!-- Central Rotating Hub -->
+  <g transform="translate(905, 145)">
+    <circle r="44" fill="#0D1117" stroke="#30363D" stroke-width="1.2" />
+    <circle r="38" fill="none" stroke="url(#accent-grad)" stroke-width="1.6" stroke-dasharray="14 8 4 8">
+      <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="18s" repeatCount="indefinite" />
+    </circle>
+    <circle r="29" fill="#121A26" stroke="#58A6FF" stroke-opacity="0.45" stroke-width="1" />
+    <text x="0" y="-3" text-anchor="middle" fill="#F0F6FC" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="800" letter-spacing="0.8">CORE</text>
+    <text x="0" y="12" text-anchor="middle" fill="#58A6FF" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="9" font-weight="600">K3S · KAFKA</text>
+  </g>
+
+  <!-- Top-Left Node: ARGUS -->
+  <g transform="translate(668, 66)">
+    <rect width="124" height="40" rx="9" fill="#0F1724" stroke="#58A6FF" stroke-opacity="0.55" stroke-width="1.1" />
+    <circle cx="16" cy="20" r="4" fill="#58A6FF">
+      <animate attributeName="opacity" values="1;0.4;1" dur="2.6s" repeatCount="indefinite" />
+    </circle>
+    <text x="28" y="18" fill="#F0F6FC" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="700">ARGUS</text>
+    <text x="28" y="31" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="9.5">Edge AI · CV</text>
+  </g>
+
+  <!-- Top-Right Node: OMNIAGENT -->
+  <g transform="translate(1018, 66)">
+    <rect width="126" height="40" rx="9" fill="#151124" stroke="#A371F7" stroke-opacity="0.55" stroke-width="1.1" />
+    <circle cx="16" cy="20" r="4" fill="#A371F7">
+      <animate attributeName="opacity" values="1;0.4;1" dur="3.1s" repeatCount="indefinite" />
+    </circle>
+    <text x="28" y="18" fill="#F0F6FC" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="700">OMNIAGENT</text>
+    <text x="28" y="31" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="9.5">Swarm · MCP</text>
+  </g>
+
+  <!-- Bottom-Left Node: TOOLSHUB -->
+  <g transform="translate(668, 184)">
+    <rect width="124" height="40" rx="9" fill="#1A130E" stroke="#F0883E" stroke-opacity="0.55" stroke-width="1.1" />
+    <circle cx="16" cy="20" r="4" fill="#F0883E">
+      <animate attributeName="opacity" values="1;0.4;1" dur="2.8s" repeatCount="indefinite" />
+    </circle>
+    <text x="28" y="18" fill="#F0F6FC" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="700">TOOLSHUB</text>
+    <text x="28" y="31" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="9.5">Rust · SQLx</text>
+  </g>
+
+  <!-- Bottom-Right Node: SYSBACKUP -->
+  <g transform="translate(1018, 184)">
+    <rect width="126" height="40" rx="9" fill="#0E1B14" stroke="#3FB950" stroke-opacity="0.55" stroke-width="1.1" />
+    <circle cx="16" cy="20" r="4" fill="#3FB950">
+      <animate attributeName="opacity" values="1;0.4;1" dur="3.4s" repeatCount="indefinite" />
+    </circle>
+    <text x="28" y="18" fill="#F0F6FC" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="700">SYSBACKUP</text>
+    <text x="28" y="31" fill="#8B949E" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="9.5">Linux DR · AUR</text>
+  </g>
 </svg>
