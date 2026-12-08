@@ -133,10 +133,12 @@
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=Ujjwal-Devloper-5&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&include_all_commits=true&count_private=true" alt="Ujjwal's GitHub Stats" height="165" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ujjwal-Devloper-5&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&langs_count=8" alt="Top Languages" height="165" />
+<img src="https://raw.githubusercontent.com/Ujjwal-Devloper-5/github-stats/generated/overview.svg#gh-dark-mode-only" alt="Ujjwal's GitHub Stats" height="205" />
+<img src="https://raw.githubusercontent.com/Ujjwal-Devloper-5/github-stats/generated/overview.svg#gh-light-mode-only" alt="Ujjwal's GitHub Stats" height="205" />
+<img src="https://raw.githubusercontent.com/Ujjwal-Devloper-5/github-stats/generated/languages.svg#gh-dark-mode-only" alt="Top Languages" height="205" />
+<img src="https://raw.githubusercontent.com/Ujjwal-Devloper-5/github-stats/generated/languages.svg#gh-light-mode-only" alt="Top Languages" height="205" />
 
-<br/>
+<br/><br/>
 
 [![GitHub Streak](https://streak-stats.demolab.com/?user=Ujjwal-Devloper-5&theme=tokyonight&hide_border=true&background=0D1117)](https://git.io/streak-stats)
 
