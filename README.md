@@ -21,7 +21,9 @@
 
 </div>
 
----
+<div align="center">
+  <img src="https://raw.githubusercontent.com/Ujjwal-Devloper-5/Ujjwal-Devloper-5/main/assets/divider.svg" width="100%" alt="" />
+</div>
 
 ## 🏛️ The Engineering Quadrant
 
@@ -42,7 +44,9 @@
 
 </div>
 
----
+<div align="center">
+  <img src="https://raw.githubusercontent.com/Ujjwal-Devloper-5/Ujjwal-Devloper-5/main/assets/divider.svg" width="100%" alt="" />
+</div>
 
 ## 🚀 Featured Production Systems
 
@@ -104,7 +108,9 @@
 * **Production Quality Gates:** Multi-stage GitHub Actions CI/CD pipelines with 73+ automated tests (85%+ coverage), k6 load testing, and webhook telemetry (Discord/Slack).
 * **Deep RCA Documentation:** Includes production root-cause analysis: [Kafka Production Issues Analysis](https://github.com/Ujjwal-Devloper-5/secure-drop-backend/blob/master/KAFKA_ISSUES_ANALYSIS.md).
 
----
+<div align="center">
+  <img src="https://raw.githubusercontent.com/Ujjwal-Devloper-5/Ujjwal-Devloper-5/main/assets/divider.svg" width="100%" alt="" />
+</div>
 
 ## 🖥️ Infrastructure & Systems Engineering
 
@@ -113,7 +119,9 @@
 * **Dual-Layer Mesh Networking:** Isolated internal VirtIO network bridges combined with an encrypted Tailscale overlay mesh; host-level filtering via OpenSnitch eBPF and CrowdSec intrusion prevention.
 * **Infrastructure as Code (IaC):** Automated multi-VM configuration management using **Ansible** and cloud provisioning via **Terraform** on AWS.
 
----
+<div align="center">
+  <img src="https://raw.githubusercontent.com/Ujjwal-Devloper-5/Ujjwal-Devloper-5/main/assets/divider.svg" width="100%" alt="" />
+</div>
 
 ## 🛠️ Technical Stack & Tooling
 
@@ -127,7 +135,9 @@
 | **Linux & Systems** | Arch Linux, KVM / QEMU, Libvirt, Systemd Cgroups, EGL/Wayland, OpenSnitch eBPF, UFW |
 | **CI/CD & Observability** | GitHub Actions, Prometheus, Grafana, Jest, Pytest, k6 Load Testing, Winston Logging |
 
----
+<div align="center">
+  <img src="https://raw.githubusercontent.com/Ujjwal-Devloper-5/Ujjwal-Devloper-5/main/assets/divider.svg" width="100%" alt="" />
+</div>
 
 ## 📊 Live Metrics & GitHub Telemetry
 
@@ -144,7 +154,9 @@
 
 </div>
 
----
+<div align="center">
+  <img src="https://raw.githubusercontent.com/Ujjwal-Devloper-5/Ujjwal-Devloper-5/main/assets/divider.svg" width="100%" alt="" />
+</div>
 
 ## 🤝 Let's Connect
 
@@ -155,5 +167,15 @@ I am actively open to **Platform Engineering**, **Distributed Systems**, **Cloud
 * 🌐 **Location:** Jaipur, India (Remote Available)
 
 <div align="center">
-  <sub>Designed & engineered with precision by Ujjwal Kumar.</sub>
+  <img src="https://raw.githubusercontent.com/Ujjwal-Devloper-5/Ujjwal-Devloper-5/main/assets/divider.svg" width="100%" alt="" />
+</div>
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ujjwal-Devloper-5/Ujjwal-Devloper-5/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Ujjwal-Devloper-5/Ujjwal-Devloper-5/output/github-snake.svg" />
+    <img alt="Contribution graph snake animation" src="https://raw.githubusercontent.com/Ujjwal-Devloper-5/Ujjwal-Devloper-5/output/github-snake-dark.svg" />
+  </picture>
+  <br/><br/>
+  <sub>Designed &amp; engineered with precision by Ujjwal Kumar.</sub>
 </div>
