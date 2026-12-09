@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Self-Hosted Native SVG Banner (Guaranteed 100% uptime, zero external renderers) -->
-<img src="https://raw.githubusercontent.com/Ujjwal-Devloper-5/Ujjwal-Devloper-5/main/assets/banner.svg?v=2" width="100%" alt="Ujjwal Kumar Banner" />
+<img src="https://raw.githubusercontent.com/Ujjwal-Devloper-5/Ujjwal-Devloper-5/main/assets/banner.svg?v=3" width="100%" alt="Ujjwal Kumar Banner" />
 
 <br/><br/>
 
